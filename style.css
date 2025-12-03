@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-color: #acee93 !important;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #2e7d32;
+    color: #fff;
+    padding: 25px 0;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 10px;
+    font-family: "Playfair Display", serif;
+    font-size: 42px;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+}
+
+nav ul li a {
+    color: #c8e6c9;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #fff;
+}
+
+section {
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.caixa-img {
+    background-color: transparent;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0px 0px 10px #0000001a;
+    width: 100%;
+    max-width: 380px;
+    margin: 20px auto;
+}
+
+
+.caixa-img img {
+    width: 50%;
+    border-radius: 20px;
+}
+
+footer {
+    background-color: #2e7d32;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 50px;
+}
+
+img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+#Arara Azul de Lear {
+    color: #2e7d32;
+}
+
+#btnArara {
+  padding: 12px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
